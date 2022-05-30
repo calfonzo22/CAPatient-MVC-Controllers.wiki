@@ -5,7 +5,9 @@ The main purpose of this project is to understand how the Model-View and control
 ## Why a CAPSTONE customer might want you to use a private repository rather than a public one?
 
 ### There are many reason why a customer could decide to use a private repository rather than a public one. However, the main reason is the security matter for the project. It is very important understand that the "open availability" that a public repository offers is amazing. But, is it secure, considering that everyone with access to the internet and with the knowledge of the public link could access to an important project and just make a mess (in the better case)
-This is why, most Capstone customer prefer the Private Repository. It give them more control over the project itself, experiencing best administration of the resources and make them more confident about what project they are leading. This feeling of having any activity of the project under control make the different when the time is on of taking a decision about what kind of repository must be used.
+### This is why, most Capstone customer prefer the Private Repository. It give them more control over the project itself, experiencing best administration of the resources and make them more confident about what project they are leading. This feeling of having any activity of the project under control make the different when the time is on of taking a decision about what kind of repository must be used.
+
+# How This Project Works:
 
 ## Visual Studio 2019 - Project Builder
 This is the main screen where the project starts. If we take a look in the right menu, we will find folders:
