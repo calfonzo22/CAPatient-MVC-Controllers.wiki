@@ -10,6 +10,7 @@ This is why, most Capstone customer prefer the Private Repository. It give them 
 
 Customers also need an open source code for optimizing solutions for their organizations. Contributions to developments of software are essentially important for any size companies, I could say. this helps the business to keep going and gives also the owners the opportunity to get best results in short times.
 
- 
+![time](https://user-images.githubusercontent.com/106482588/170991035-2fe6a0d9-31e4-4b35-a785-b818bb5135bf.jpg)
+
 
 
