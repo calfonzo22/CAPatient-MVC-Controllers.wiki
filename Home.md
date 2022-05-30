@@ -1,6 +1,6 @@
 # Welcome to the CAPatient-MVC-Controllers wiki!
 
-# Why a CAPSTONE customer might want you to use a private repository rather than a public one?
+### Why a CAPSTONE customer might want you to use a private repository rather than a public one?
 
 There are many reason why a customer could decide to use a private repository rather than a public one. However, the main reason is the security matter for the project. It is very important understand that the "open availability" that a public repository offers is amazing. But, is it secure, considering that everyone with access to the internet and with the knowledge of the public link could access to an important project and just make a mess (in the better case).
 
